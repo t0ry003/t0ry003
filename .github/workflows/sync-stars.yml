@@ -1,0 +1,86 @@
+name: Sync GitHub Repo Stars
+
+on:
+  schedule:
+    # Daily at 04:15 UTC
+    - cron: "15 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-profile-stars
+  cancel-in-progress: false
+
+jobs:
+  sync-stars:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Refresh live repository star badges in README.md
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, urllib.request
+          from pathlib import Path
+
+          readme_path = Path("README.md")
+          text = readme_path.read_text(encoding="utf-8")
+
+          headers = {
+              "Accept": "application/vnd.github+json",
+              "User-Agent": "t0ry003-profile-auto-sync",
+          }
+          token = os.environ.get("GITHUB_TOKEN")
+          if token:
+              headers["Authorization"] = f"Bearer {token}"
+
+          req = urllib.request.Request(
+              "https://api.github.com/users/t0ry003/repos?per_page=100",
+              headers=headers,
+          )
+          with urllib.request.urlopen(req, timeout=15) as resp:
+              repos = json.loads(resp.read().decode("utf-8"))
+
+          stars_by_name = {
+              r["name"].lower(): int(r.get("stargazers_count", 0))
+              for r in repos
+              if isinstance(r, dict) and "name" in r
+          }
+
+          pattern = re.compile(
+              r'(<a href="https://github\.com/t0ry003/([^"]+)"><strong>[^<]+</strong></a>\s*&nbsp;<code>)(\d+)(\s*★\s*GitHub</code>)',
+              re.IGNORECASE,
+          )
+
+          def repl(m: re.Match) -> str:
+              repo_key = m.group(2).lower()
+              stars = stars_by_name.get(repo_key)
+              if stars is None or stars <= 0:
+                  return m.group(0)
+              return f"{m.group(1)}{stars}{m.group(4)}"
+
+          updated = pattern.sub(repl, text)
+          if updated != text:
+              readme_path.write_text(updated, encoding="utf-8")
+              print("Updated star badges in README.md")
+          else:
+              print("Star badges are already up to date.")
+          PY
+
+      - name: Commit & push if README changed
+        run: |
+          if [ -z "$(git status --porcelain README.md)" ]; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore(auto-sync): update live GitHub star counts in README"
+          git push origin main
