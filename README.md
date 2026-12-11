@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
-  <img alt="Rareș Olteanu — CAD Software Engineer &amp; AI Harness Engineer" src="assets/header-dark.svg" width="100%" />
+  <img alt="Rareș Cristian — CAD Software Engineer &amp; AI Harness Engineer" src="assets/header-dark.svg" width="100%" />
 </picture>
 
 <br />
@@ -133,5 +133,5 @@
 <br />
 
 <div align="center">
-  <sub>Turning multi-hour manual engineering workflows into deterministic, unattended software &nbsp;·&nbsp; <a href="https://t0ry003.github.io/t0ry003.me/">t0ry003.me</a></sub>
+  <sub>Rareș-Cristian Olteanu &nbsp;·&nbsp; Turning multi-hour manual engineering workflows into deterministic, unattended software &nbsp;·&nbsp; <a href="https://t0ry003.github.io/t0ry003.me/">t0ry003.me</a></sub>
 </div>
