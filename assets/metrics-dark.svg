@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 86" width="880" height="86" role="img" aria-label="Engineering Impact Metrics">
+  <defs>
+    <style>
+      .sans { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Transparent card container with crisp hairline border -->
+  <rect x="0.5" y="0.5" width="879" height="85" rx="12" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+
+  <!-- Column dividers -->
+  <line x1="293" y1="14" x2="293" y2="72" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"/>
+  <line x1="587" y1="14" x2="587" y2="72" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"/>
+
+  <!-- Metric 1 -->
+  <text x="26" y="34" class="mono" font-size="16" font-weight="600" fill="#fafafa">2–3h → ~1h</text>
+  <text x="26" y="55" class="sans" font-size="12" fill="#a1a1aa">Unattended silicon IP onboarding</text>
+  <text x="26" y="70" class="sans" font-size="12" fill="#71717a">via custom agentic AI harness</text>
+
+  <!-- Metric 2 -->
+  <text x="319" y="34" class="mono" font-size="16" font-weight="600" fill="#fafafa">2–3d → On-demand</text>
+  <text x="319" y="55" class="sans" font-size="12" fill="#a1a1aa">Automated Jira &amp; onboarding</text>
+  <text x="319" y="70" class="sans" font-size="12" fill="#71717a">intelligence reporting pipeline</text>
+
+  <!-- Metric 3 -->
+  <text x="613" y="34" class="mono" font-size="16" font-weight="600" fill="#38bdf8">UPB ETTI ’26</text>
+  <text x="613" y="55" class="sans" font-size="12" fill="#a1a1aa">B.Eng. Electronics &amp; IT</text>
+  <text x="613" y="70" class="sans" font-size="12" fill="#71717a">Hardware-to-AI systems</text>
+</svg>
