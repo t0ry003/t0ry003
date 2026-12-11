@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 98 32" width="98" height="32" role="img" aria-label="Portfolio">
+  <rect x="0.5" y="0.5" width="97" height="31" rx="9" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  <rect x="9" y="8" width="16" height="16" rx="4.5" fill="none" stroke="#38bdf8" stroke-width="1.4"/><text x="17" y="19.5" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="10.5" font-weight="700" fill="#fafafa" text-anchor="middle">R</text>
+  <text x="32" y="20" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#fafafa">Portfolio</text>
+</svg>
