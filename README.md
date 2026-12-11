@@ -37,24 +37,28 @@ CAD Software Engineer at **[Marvell Technology](https://www.marvell.com/)** *(ED
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/t0ry003/HomeForge"><strong>HomeForge</strong></a> &nbsp;<code>B.Eng. Thesis ’26</code><br /><br />
+      <img src="https://raw.githubusercontent.com/t0ry003/HomeForge/master/logos/favicon/favicon.svg" alt="HomeForge" width="22" height="22" align="absmiddle" />
+      &nbsp;<a href="https://github.com/t0ry003/HomeForge"><strong>HomeForge</strong></a> &nbsp;<code>B.Eng. Thesis ’26</code><br /><br />
       Self-hosted DIY IoT &amp; solar energy control plane with zero-config ESP32 onboarding and live React Flow topology.<br /><br />
       <code>Next.js</code> · <code>TypeScript</code> · <code>Django</code> · <code>MQTT</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/t0ry003/kodi-media-organizer-app"><strong>Kodi Media Organizer</strong></a> &nbsp;<code>Cross-Platform</code><br /><br />
+      <img src="https://raw.githubusercontent.com/t0ry003/kodi-media-organizer-app/main/assets/icon.svg" alt="Kodi Media Organizer" width="22" height="22" align="absmiddle" />
+      &nbsp;<a href="https://github.com/t0ry003/kodi-media-organizer-app"><strong>Kodi Media Organizer</strong></a> &nbsp;<code>Cross-Platform</code><br /><br />
       Zero-copy APFS &amp; NTFS hardlink engine with a Textual TUI, macOS LaunchAgent sync, and a 108-test suite.<br /><br />
       <code>Python</code> · <code>Textual TUI</code> · <code>uv</code> · <code>pytest</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/t0ry003/YoutubePlayListDL"><strong>YoutubePlayListDL</strong></a> &nbsp;<code>8 ★ GitHub</code><br /><br />
+      <img src="https://raw.githubusercontent.com/t0ry003/YoutubePlayListDL/main/images/youtubedownloadicon.png" alt="YoutubePlayListDL" width="22" height="22" align="absmiddle" />
+      &nbsp;<a href="https://github.com/t0ry003/YoutubePlayListDL"><strong>YoutubePlayListDL</strong></a> &nbsp;<code>8 ★ GitHub</code><br /><br />
       Lightweight Python &amp; FFmpeg CLI utility for fast, low-overhead YouTube playlist extraction.<br /><br />
       <code>Python</code> · <code>FFmpeg</code> · <code>CLI</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/t0ry003/SmartDash"><strong>SmartDash</strong></a> &nbsp;<code>4 ★ GitHub</code><br /><br />
+      <img src="https://raw.githubusercontent.com/t0ry003/SmartDash/master/static/images/Icon.png" alt="SmartDash" width="22" height="22" align="absmiddle" />
+      &nbsp;<a href="https://github.com/t0ry003/SmartDash"><strong>SmartDash</strong></a> &nbsp;<code>4 ★ GitHub</code><br /><br />
       Minimalist modular web dashboard built for monitoring and controlling smart home devices on Raspberry Pi.<br /><br />
       <code>Python</code> · <code>Flask</code> · <code>Raspberry Pi</code>
     </td>
